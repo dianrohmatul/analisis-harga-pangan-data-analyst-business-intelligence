@@ -139,27 +139,16 @@ Dashboard kedua menyajikan indikator beban harga terhadap Garis Kemiskinan, ting
 | Data visualization | Tableau Public |
 | Supporting tools | Microsoft Excel |
 
-## 10. Project Structure
-
-```text
-.
-├── README.md
-└── dashboard/
-    └── screenshots/
-        ├── Mockup Dashboard 1.webp
-        ├── Mockup Dashboard 2.webp
-        ├── dashboard_1.webp
-        └── dashboard_2.webp
-```
-
-Tambahkan folder dan berkas lain seperti `scripts/`, `notebooks/`, `database/`, `pentaho/`, dan `data/` apabila berkas proyek terkait memang disertakan dalam repository.
-
-## 11. Project Team
+## 10. Project Team
 
 Capstone Project ini merupakan bagian dari Celerates Acceleration Mastery Program (CAMP) Batch 5 pada track Data Analyst & Business Intelligence.
 
 Tambahkan nama anggota tim dan pembagian kontribusi sesuai susunan tim proyek.
+1. Dian Rohmatul Islam
+2. Afifah
+3. Guntoro Satriaji
+4. Fawwaz Azri
+5. Savitri
 
-## 12. Disclaimer
-
+## 11. Disclaimer
 Analisis dalam proyek ini bersifat deskriptif dan bergantung pada cakupan, kualitas, serta ketersediaan data yang digunakan. Rasio harga terhadap Garis Kemiskinan bukan ukuran langsung pengeluaran rumah tangga. Selisih harga antartingkat pasar bukan laba bersih atau margin keuntungan aktual. Hasil analisis juga tidak dimaksudkan untuk menyimpulkan hubungan sebab-akibat.
