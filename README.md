@@ -109,7 +109,7 @@ Rancangan awal dashboard digunakan sebagai acuan tata letak, pemilihan indikator
 **Dashboard 1 – Monitor Volatilitas Harga dan Lonjakan Musiman Pangan**
 
 ![Rancangan Dashboard 1](dashboard/screenshots/Mockup Dashboard 1.webp) 
-![Rancangan Dashboard 1](dashboard/Mockup Dashboard 1.webp) 
+
 
 **Dashboard 2 – Evaluasi Pemerataan Kesejahteraan: Beban Garis Kemiskinan dan Margin Distribusi**
 
