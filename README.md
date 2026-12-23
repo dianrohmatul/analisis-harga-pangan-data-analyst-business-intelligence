@@ -113,7 +113,7 @@ Rancangan awal dashboard digunakan sebagai acuan dalam menentukan tata letak, pe
 
 **Dashboard 1 – Monitor Volatilitas Harga dan Lonjakan Musiman Pangan**
 
-![Rancangan Dashboard 1](dashboard/screenshots/dashboard_1_design.webp)
+![Rancangan Dashboard 1](dashboard/screenshots/Mockup Dashboard 1.webp)
 
 **Dashboard 2 – Evaluasi Pemerataan Kesejahteraan: Beban Garis Kemiskinan dan Margin Distribusi**
 
