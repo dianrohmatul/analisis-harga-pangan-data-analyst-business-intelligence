@@ -102,18 +102,37 @@ Temuan tersebut merupakan hasil analisis deskriptif atas data dan periode yang d
 
 Dashboard dibuat menggunakan Tableau Public dengan font Tableau Medium dan palet warna teal, biru kehijauan, krem, oranye, serta putih.
 
+
+## 8. Dashboard and Visualization
+
+Dashboard dikembangkan menggunakan Tableau Public dengan font Tableau Medium dan kombinasi warna teal, biru kehijauan, krem, oranye, serta putih.
+
 ### 8.1 Dashboard Design
 
-Rancangan awal dashboard digunakan sebagai acuan tata letak, pemilihan indikator, dan komponen visual sebelum implementasi.
+Rancangan awal dashboard digunakan sebagai acuan dalam menentukan tata letak, pemilihan indikator, dan komponen visual sebelum proses implementasi.
 
 **Dashboard 1 – Monitor Volatilitas Harga dan Lonjakan Musiman Pangan**
 
-![Rancangan Dashboard 1](dashboard/screenshots/Mockup Dashboard 1.webp) 
-
+![Rancangan Dashboard 1](dashboard/screenshots/dashboard_1_design.webp)
 
 **Dashboard 2 – Evaluasi Pemerataan Kesejahteraan: Beban Garis Kemiskinan dan Margin Distribusi**
 
 ![Rancangan Dashboard 2](dashboard/screenshots/dashboard_2_design.webp)
+
+### 8.2 Dashboard Implementation
+
+**Dashboard 1 – Monitor Volatilitas Harga dan Lonjakan Musiman Pangan (2024–2026)**
+
+![Hasil Dashboard 1](dashboard/screenshots/dashboard_1.webp)
+
+Dashboard pertama menampilkan rata-rata harga nasional, indeks volatilitas, dampak lonjakan harga pada HBKN, frekuensi anomali harga, persebaran rata-rata harga pangan, komoditas dengan volatilitas tertinggi, serta tren harga bulanan dibandingkan Moving Average 3 Bulan.
+
+**Dashboard 2 – Evaluasi Pemerataan Kesejahteraan: Beban Garis Kemiskinan dan Margin Distribusi**
+
+![Hasil Dashboard 2](dashboard/screenshots/dashboard_2.webp)
+
+Dashboard kedua menyajikan indikator beban harga terhadap Garis Kemiskinan, tingkat kemiskinan regional (P0), margin rantai pasok, disparitas margin rantai pasok, kuadran kerentanan kemiskinan terhadap beban harga, serta matriks beban harga berdasarkan provinsi dan periode semester.
+
 
 ### 8.2 Dashboard Implementation
 
