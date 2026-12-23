@@ -1,0 +1,15 @@
+Baris: 36,204 | Periode: 2024-01-01 s/d 2026-04-01 | Hari unik: 28
+Missing harga: 486 (1.3%)
+Duplikat kunci: 0
+Missing terbanyak per provinsi:
+jenis_pasar        provinsi      
+Pedagang Besar     Maluku Utara      25
+Produsen           Bengkulu          24
+Pasar Modern       Maluku Utara      21
+Pasar Tradisional  Maluku Utara      20
+                   Papua             20
+                   DKI Jakarta       20
+Pasar Modern       Sumatera Barat    20
+Pasar Tradisional  Sumatera Barat    20
+                   Riau              20
+Produsen           Banten            18
